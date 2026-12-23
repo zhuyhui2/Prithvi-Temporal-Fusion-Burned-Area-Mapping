@@ -1,0 +1,42 @@
+# Data and model parameters are distributed separately.
+/data/
+/splits/
+/models/local_28_models/
+/models/training_initializers/
+*.ckpt
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.tif
+*.tiff
+*.npz
+*.npy
+*.h5
+*.hdf5
+*.zip
+*.tar
+*.tar.gz
+
+# Experiments and caches
+/runs/
+/results/
+/outputs/
+/logs/
+lightning_logs/
+wandb/
+.cache/
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+.DS_Store
+
+# Local credentials and settings
+.env
+.env.*
+.huggingface/
+.hf/
+.netrc
+*.pem
+*.key

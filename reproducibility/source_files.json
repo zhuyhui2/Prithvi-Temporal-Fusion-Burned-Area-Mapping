@@ -1,0 +1,474 @@
+{
+  "LICENSE": {
+    "bytes": 1068,
+    "sha256": "1854aae459ea222bb6f644e907a16008730b89975ecd09a0470f9f39bdb0a3fb"
+  },
+  "LICENSES/APACHE-2.0.txt": {
+    "bytes": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  "LICENSES/THIRD_PARTY_NOTICES.md": {
+    "bytes": 7735,
+    "sha256": "4bca16e1bb4470048c226e0b82d8c3f95081160eafb3b0a9dbd7642cab22556e"
+  },
+  "PORTABILITY_NOTES.md": {
+    "bytes": 1387,
+    "sha256": "a13d35b5b4c0d889b5e9efc1d0aecdaaa5523a5b17b7ff14b13f71803dcca974"
+  },
+  "code/build_incomplete_heldout_manifest.py": {
+    "bytes": 2081,
+    "sha256": "401c8472dd7c81fae117c3040755b7c344e046a2b2dea8cd3b5bddfbdd11786b"
+  },
+  "code/capture_reproducibility.py": {
+    "bytes": 2394,
+    "sha256": "c23f5c93fd717d87190a2ffaab1dbdff12827d8818f5c756c51ba547bd272e7e"
+  },
+  "code/data_build/build_temporal_hls_lab.py": {
+    "bytes": 46615,
+    "sha256": "b40a8faa8884d0a1029963c5312b50a904b68fa3d90c8be01d4abf47e83df52f"
+  },
+  "code/data_build/update_temporal_metadata_pre60_post60.py": {
+    "bytes": 11626,
+    "sha256": "656beb801f827256ca413fcef5edf2ab671612fd2e3aba4c9d8883769942200b"
+  },
+  "code/diagnostics/diagnose_impactmesh50_shift.py": {
+    "bytes": 7859,
+    "sha256": "5ec6ee07bb6d75ade45db04c485095baac2b6d08366545dccb64f4321a53b25d"
+  },
+  "code/evaluation/build_impactmesh_hls30m_matched_v2_all_models_manifest.py": {
+    "bytes": 5232,
+    "sha256": "9aa32a40f2e65eda9e753e559628a029227c8875a46360fc36548ae842c33074"
+  },
+  "code/evaluation/build_main_evaluation_manifest.py": {
+    "bytes": 2947,
+    "sha256": "a782ff28b875f808fa8873e940bfa76cd801b48749d3f0d8be6bf01cc534a0d1"
+  },
+  "code/evaluation/evaluate_standard.py": {
+    "bytes": 24842,
+    "sha256": "3d4b54571d724724fc4406eeb450a7032c3e0ca557385b6c6405a717e863dc8d"
+  },
+  "code/evaluation/evaluate_utae.py": {
+    "bytes": 12336,
+    "sha256": "0b0f6ad1b5c6fe354e2e0e8b5773b9510309d0d21ff4e53334dcc512a9bb984b"
+  },
+  "code/evaluation/read_threshold.py": {
+    "bytes": 700,
+    "sha256": "9c468f8c143da6307f4063d175c6ad29573a846fdb4c6390738630fbeb760492"
+  },
+  "code/finalize_source804_valid_subset.py": {
+    "bytes": 15969,
+    "sha256": "a31ed0d208afd5305eee3c93f8a4150e28601c85b5771752e080e82f6d986216"
+  },
+  "code/generate_bidirectional_target_residual_3t_heldout_manifest.py": {
+    "bytes": 3163,
+    "sha256": "2de7aa2e5e448a7d35a95d9e242b3a9da0de789636eb06d7b863b7e811f7689e"
+  },
+  "code/generate_heldout_matrix.py": {
+    "bytes": 6923,
+    "sha256": "86aa23de5a27ab4a914b98a5de291c152628c0a4d67edae32b55bde75aca8c5e"
+  },
+  "code/generate_local_matrix.py": {
+    "bytes": 13899,
+    "sha256": "51dfbdaf6eab0dab2c442d1ffe1b6bcae0a6a8a905016f7018cce8c7d21caff5"
+  },
+  "code/generate_selected_heldout_manifests.py": {
+    "bytes": 7650,
+    "sha256": "8be2ff5f6378c7e638b6bb96732568125a1f71d10317cc42805e90130507e774"
+  },
+  "code/generate_supplemental_high_accuracy_heldout_manifest.py": {
+    "bytes": 3579,
+    "sha256": "ec20c03283e9fa1a1e7fc11e8d2eccc127e7682001fbfa8bb5983eeecfe95ae2"
+  },
+  "code/manifest_row.py": {
+    "bytes": 883,
+    "sha256": "ff42694ca64e537a09f2f6b364108327b8913251766915fcfbab98a3c8afbc13"
+  },
+  "code/modeling/burnscar_preprocessing.py": {
+    "bytes": 4253,
+    "sha256": "a79acb5bcd1bb9776df79b1e0f31e22a860f8b6f605d407891106dad808fb1fc"
+  },
+  "code/modeling/burnscar_single_t_datamodule.py": {
+    "bytes": 3103,
+    "sha256": "60ebd252c507df1adee4a663e1b5b35732c4a4b164592c2bccd95e2f75cb39db"
+  },
+  "code/modeling/burnscar_single_t_dataset.py": {
+    "bytes": 6230,
+    "sha256": "fa9539101982737a2b1277d7090b92ab34cd617cd33309c817d623e5c31383c7"
+  },
+  "code/modeling/burnscar_temporal_2t_change_datamodule.py": {
+    "bytes": 4280,
+    "sha256": "ed735907ed6c5ea9e354b7d08822a9cf84e8b163a3d7f7bf0caab1d172fa6b12"
+  },
+  "code/modeling/burnscar_temporal_2t_change_dataset.py": {
+    "bytes": 14829,
+    "sha256": "3c55da6a7b3a5131f381de078138b85110d7a84a26d6c146445f3fc127a3c0f2"
+  },
+  "code/modeling/burnscar_temporal_2t_datamodule.py": {
+    "bytes": 3234,
+    "sha256": "1d6071a6055365d9482586ba4f5c9f07bd015158c01d1373bb241e9835488d17"
+  },
+  "code/modeling/burnscar_temporal_2t_dataset.py": {
+    "bytes": 7554,
+    "sha256": "efc12ddb7a4a0fc63e95e5b90531aa9e4e95c947a34b7793f813d6a2071e7c2a"
+  },
+  "code/modeling/burnscar_temporal_3t_datamodule.py": {
+    "bytes": 3234,
+    "sha256": "d1a58898dbd6d4031076d718855a53b1847d247eb59d062504084eefc82dfcc9"
+  },
+  "code/modeling/burnscar_temporal_3t_dataset.py": {
+    "bytes": 7863,
+    "sha256": "692f1a77e87facf459edab366325e3b3c686a738fe06c96e91098056748627f0"
+  },
+  "code/modeling/change_fuse_model.py": {
+    "bytes": 92014,
+    "sha256": "bd4e40b7e9b66577f7f3f9ef84dda69795689bfdbc383dc31a49fc62fc08db16"
+  },
+  "code/modeling/published_official_burnscars_datamodule.py": {
+    "bytes": 2087,
+    "sha256": "916efa00bf38a7a7532f429b037f5e7e92dad8953cf0ab7d27f83b41150545e9"
+  },
+  "code/modeling/published_official_burnscars_dataset.py": {
+    "bytes": 3945,
+    "sha256": "0ef0b11209759ca3ce5ee3a676ca97549ae15395b0fa11978276279dfb8aa89e"
+  },
+  "code/modeling/strategy_tasks.py": {
+    "bytes": 30047,
+    "sha256": "bea267b3b408f56be7797887e3358a5dc70bf2571a8fa6578e5fd397da0d84a1"
+  },
+  "code/modeling/tl_metadata_utils.py": {
+    "bytes": 3670,
+    "sha256": "6694bb54f82d513eccb3cf7b13c96882b2bf387e004e4f868bf9909eb4ab3497"
+  },
+  "code/preflight_final_3t.py": {
+    "bytes": 4749,
+    "sha256": "56acb210bd5c8e8210149d9622b06d1b7f27609d214fd2c828d22668b64f57e0"
+  },
+  "code/preflight_local_matrix.py": {
+    "bytes": 7818,
+    "sha256": "393a699f622fe35a2076907217e10d7f511a760019c7f3313b9ee8012077eea7"
+  },
+  "code/record_local_run.py": {
+    "bytes": 3627,
+    "sha256": "24c8b9c87637af4270ca5d598326cd827ed7a5ce2c3aa870304dc3b0b412d76a"
+  },
+  "code/relocate_and_freeze_paper1_data.py": {
+    "bytes": 28904,
+    "sha256": "aff83dc7b5e52502855911eda1fabe4fb55eb8c3990652c4560d476fabf58746"
+  },
+  "code/reporting/build_current_model_overview.py": {
+    "bytes": 10411,
+    "sha256": "86a9a8213206d1c7c69af654ccc9ab8c9f4d286930bb18b95d20fa053ef10333"
+  },
+  "code/reporting/build_recommended_checkpoint_manifest.py": {
+    "bytes": 7732,
+    "sha256": "554e9f5077d7066ebccf6a0e9dc8d9c5016c0c552a537f13cddd382040390127"
+  },
+  "code/reporting/generate_release_sha256.py": {
+    "bytes": 3052,
+    "sha256": "f61c0eac27958f0cdc94f4791c4ff9e60066fb1a05588073e2be42a24c8249c1"
+  },
+  "code/reporting/summarize_impactmesh_hls30m_matched_v2.py": {
+    "bytes": 4374,
+    "sha256": "4051e856abd0011e1881ea958fc21c23eb8d1466b4e739a757b4c5691a64e19c"
+  },
+  "code/statistics/final_model_bootstrap_suite.py": {
+    "bytes": 9804,
+    "sha256": "18cfeef234128aa816a08c5350403a174ef3305f02c104eafac9f9f59a7f754c"
+  },
+  "code/statistics/final_selected_heldout_bootstrap.py": {
+    "bytes": 6795,
+    "sha256": "bbed8f8fd40a61a7c34e23dc9e1130b2f5cba1b4392fa922ab1a00f1a7ba0425"
+  },
+  "code/statistics/flagship_paired_bootstrap_suite.py": {
+    "bytes": 22207,
+    "sha256": "bed3237b521c080a0e0c47dc872f506eb622dce492be41ef4cc6173b92d05a7d"
+  },
+  "code/statistics/official_reference_figure_comparisons.py": {
+    "bytes": 12551,
+    "sha256": "2eb152b47fc01bc929375562157707bf46524086508550571f33bc703c6f973a"
+  },
+  "code/statistics/paired_cluster_bootstrap.py": {
+    "bytes": 4409,
+    "sha256": "b2eb43c91176987c98ae7f6c31636e6d61fede6cba19b706e2174d46a0c34bdf"
+  },
+  "code/summarize_local_matrix.py": {
+    "bytes": 4961,
+    "sha256": "23f4d68ad77a76cd897868f34cb0998e2552fb104d3d5b23cab4b3307f41ee1a"
+  },
+  "code/summarize_selected_heldout.py": {
+    "bytes": 3993,
+    "sha256": "e259008240069b912f32aa91c3b08beb895c177e0b00bf7dc2f0bc47ade3b2c1"
+  },
+  "code/summarize_supplemental_high_accuracy_heldout.py": {
+    "bytes": 2811,
+    "sha256": "2ac1d6b495102b13cd1d61abefdbdfcdb29e2c0b7123a87662b4a9fa66cfb6ea"
+  },
+  "code/summarize_utae_full_physical_heldout.py": {
+    "bytes": 3452,
+    "sha256": "3e9d8cb2f55b56f8d8eecacabc0fc3d82fb8dff4da452e14c100da8f01879cb8"
+  },
+  "code/utae/train_utae.py": {
+    "bytes": 15646,
+    "sha256": "83a64193c72e018b9c07668562faaa1ee1a3a3cddf7b9636d48da46dc9a985a8"
+  },
+  "code/utae/utae_data.py": {
+    "bytes": 13022,
+    "sha256": "949fe2f80bfba39047adebc0192b8a0235df1c37dc3b4f5e924c6307900c21fa"
+  },
+  "code/utae/utae_model.py": {
+    "bytes": 10986,
+    "sha256": "a740edb2beeec02d61c9cfa6700ae47736896fb461ead03fb2cedbe10952d60c"
+  },
+  "code/verify_paper1_completion_gate.py": {
+    "bytes": 2375,
+    "sha256": "92213073be3a303343447a9632f7c32d96235fbcda4ce441cf5848d6c4ae3837"
+  },
+  "configs/resolved_runs/matched_official_recipe_single_t_seed0.yaml": {
+    "bytes": 4576,
+    "sha256": "05d425db1d3be53ddf5ef5c6d99321174cc5dd8f2d460075285616326f5c9794"
+  },
+  "configs/resolved_runs/prithvi_3t_bidirectional_dnbr_only_seed0.yaml": {
+    "bytes": 3850,
+    "sha256": "715e8703767ea6eb644b53cf42a7908d96b3e4ecdf86d56fd2354cad9d6625dd"
+  },
+  "configs/resolved_runs/prithvi_3t_cpost_only_seed0.yaml": {
+    "bytes": 3862,
+    "sha256": "5d8b3a421ec5149c48c2bc7a78173a83ab2d02418643c2f422828cac4bd338c6"
+  },
+  "configs/resolved_runs/prithvi_3t_cpre_only_seed0.yaml": {
+    "bytes": 3861,
+    "sha256": "7f7ffc1ff71aec80976e18aedff994b243b41da8e4bab0cd6f232c5dcfb2f632"
+  },
+  "configs/resolved_runs/prithvi_3t_d4_seed1.yaml": {
+    "bytes": 3163,
+    "sha256": "72c67c200e4d75d4893dbf16e6a1f4156ecf02469540070d585dde978034d2b6"
+  },
+  "configs/resolved_runs/prithvi_3t_dual_dnbr_freeze_seed0.yaml": {
+    "bytes": 4059,
+    "sha256": "e4a7ce459c1dd4fe1cda77627e0370bd4a5d33ffd33f383fc2e955a657f56ff4"
+  },
+  "configs/resolved_runs/prithvi_3t_dual_full_freeze_seed0.yaml": {
+    "bytes": 4095,
+    "sha256": "88048ee1b60228a42a9f236dbf91d5143018c4198b7569359431147979a0bb4d"
+  },
+  "configs/resolved_runs/prithvi_3t_dual_full_last4_seed0.yaml": {
+    "bytes": 4269,
+    "sha256": "a8ce0b5292c91b040535ca59637e512d6d730c00abbee7037ad51b9be82b8f2e"
+  },
+  "configs/resolved_runs/prithvi_3t_physical_adapter_seed0.yaml": {
+    "bytes": 3939,
+    "sha256": "de52cfe10d2769e6a56da11fd297a61c574eb4fe355d4701bf43aa5252ba0610"
+  },
+  "configs/resolved_runs/prithvi_3t_physical_branch_only_seed0.yaml": {
+    "bytes": 3728,
+    "sha256": "2e5ee1f2118179b3f674caaad6bb002a2ecee958bd10fb3c1ff9bad429d467f6"
+  },
+  "configs/resolved_runs/prithvi_3t_physical_e2e_seed0.yaml": {
+    "bytes": 3864,
+    "sha256": "3ecc1e9cecd2508ec711c395e8db701a18c7d0009aaeb555426d4c51d2adacfd"
+  },
+  "configs/resolved_runs/prithvi_3t_physical_freeze_encoder_seed0.yaml": {
+    "bytes": 3897,
+    "sha256": "969c537d4847f39baea5649c2108dcd7b097d1f94d58df3d500c1a83ca1f8226"
+  },
+  "configs/resolved_runs/prithvi_3t_physical_multiscale_seed0.yaml": {
+    "bytes": 3975,
+    "sha256": "b23dd251c6070beb9ec4276fbe6de4d2650430dde04f50542e9e5ed86b55d0d0"
+  },
+  "configs/resolved_runs/prithvi_bidirectional_target_residual_3t_seed1.yaml": {
+    "bytes": 3725,
+    "sha256": "09ead1476bd5eec37ec9ac251b80086f72279864a6cb5d5b41e0a8b6b80a8223"
+  },
+  "configs/resolved_runs/prithvi_chronological_3t_seed0.yaml": {
+    "bytes": 3182,
+    "sha256": "c49ad17b4e2e43a96e2a099fc1d4bc456a731e46e7d2bd748d5fffee55d6f4cb"
+  },
+  "configs/resolved_runs/prithvi_plain_post_2t_seed1.yaml": {
+    "bytes": 3161,
+    "sha256": "c363af56504b057229d02b58c8a68455fd8bd6c89225163d1b742dff0982f767"
+  },
+  "configs/resolved_runs/prithvi_plain_pre_2t_seed2.yaml": {
+    "bytes": 3160,
+    "sha256": "6c1adf3c382e3eb9fcb6e13453e527df03e1101409b72c0666655ad2ce91a43a"
+  },
+  "configs/resolved_runs/prithvi_post2_postchange_e2e_seed0.yaml": {
+    "bytes": 3871,
+    "sha256": "c6c5c19edbcf37ede0ccaf369a0cbb492def0b570625adbe34a05f2fed3f2dc2"
+  },
+  "configs/resolved_runs/prithvi_pre2_prechange_e2e_seed2.yaml": {
+    "bytes": 3856,
+    "sha256": "4f98dc2591b0818f69df637ae83033b849df9890fd69d2a03fa4d7d8aa474f38"
+  },
+  "configs/resolved_runs/prithvi_single_t_seed1.yaml": {
+    "bytes": 3107,
+    "sha256": "de75df11e1e87d8049e410d2a61a073ada6fb9aee4bfd2ad41ffafef38ec77a8"
+  },
+  "configs/resolved_runs/prithvi_target_residual_2t_seed1.yaml": {
+    "bytes": 3687,
+    "sha256": "c3b0c23ff9b31b1c936ad04d8d8d966198bae3ee32526a83407b81ddce1059a4"
+  },
+  "configs/resolved_runs/prithvi_temporal_adapter_2t_seed1.yaml": {
+    "bytes": 3690,
+    "sha256": "4265ed3cc759d10cf78194413e0687c2d4d111d85f6fad7a8aff59f8c09464a4"
+  },
+  "configs/resolved_runs/utae_3t_bidirectional_dnbr_seed2.yaml": {
+    "bytes": 1054,
+    "sha256": "775f408e89486124c7f655fb92a8d568a2566675976f29fa01860832cf643ddc"
+  },
+  "configs/resolved_runs/utae_3t_full_physical_seed0.yaml": {
+    "bytes": 1063,
+    "sha256": "b39b017846fef5175d6a250cc452dfaa969aeb3d76f240760a31bda888195e25"
+  },
+  "configs/resolved_runs/utae_chronological_3t_seed1.yaml": {
+    "bytes": 1049,
+    "sha256": "b93de413d9dcc59afd839eb6684ede76619c61633f7b1d55f90169bc98a5c453"
+  },
+  "configs/resolved_runs/utae_post_2t_seed0.yaml": {
+    "bytes": 1042,
+    "sha256": "08d080171c4e9e9b694d31566db40d1f9231e43011959788641cd8c94a794fe0"
+  },
+  "configs/resolved_runs/utae_pre_2t_seed2.yaml": {
+    "bytes": 1042,
+    "sha256": "ea401a1fc7d9d0052786aba57466e376192777a644054512e0e44cf4e1f1de09"
+  },
+  "configs/resolved_runs/utae_single_t_seed0.yaml": {
+    "bytes": 1032,
+    "sha256": "8829bca3bf6522f5cd1781f4f758b7963124ec6717b49d0659f0ad5083a424f8"
+  },
+  "configs/templates/local_matrix/matched_official_recipe_single_t.yaml": {
+    "bytes": 3005,
+    "sha256": "3da14dca5f0d0363c1569d8174f4e9dc784b3eacff9d925260338c39cc59fcb4"
+  },
+  "configs/templates/local_matrix/prithvi_3t_bidirectional_dnbr_only.yaml": {
+    "bytes": 3022,
+    "sha256": "6a5ffaf7c58f8050fb5f9749f713b87e9dcb193627a13ac2fc0450d408e36a61"
+  },
+  "configs/templates/local_matrix/prithvi_3t_cpost_only.yaml": {
+    "bytes": 3047,
+    "sha256": "32e880dd6bbc304134ea79a8998d12dac99353383725258783dd0c58a49ce577"
+  },
+  "configs/templates/local_matrix/prithvi_3t_cpre_only.yaml": {
+    "bytes": 3047,
+    "sha256": "8a225508c3c4c1711c125cee86ff7fd938bf013fcaa47a0b750ed501929527da"
+  },
+  "configs/templates/local_matrix/prithvi_3t_d4.yaml": {
+    "bytes": 2438,
+    "sha256": "fef30cfe8e80189afa071f5f9dd7017300cb44c938387b715e6f883496a56fce"
+  },
+  "configs/templates/local_matrix/prithvi_3t_dual_dnbr_freeze.yaml": {
+    "bytes": 2946,
+    "sha256": "a2b7944d5a293ccb55ac33a275aa420ed821f0f2cbb879043e5ed21dc1dec50e"
+  },
+  "configs/templates/local_matrix/prithvi_3t_dual_full_freeze.yaml": {
+    "bytes": 2976,
+    "sha256": "4a1767e6d5f1b93f0d43205c13720c8e4bde6195cec8139b802d33df7012ae28"
+  },
+  "configs/templates/local_matrix/prithvi_3t_dual_full_last4.yaml": {
+    "bytes": 3167,
+    "sha256": "708148492bfcb38d6c0cc8371416a11feaa13c1c07424d05243e6429f8de4b31"
+  },
+  "configs/templates/local_matrix/prithvi_3t_physical_adapter.yaml": {
+    "bytes": 3105,
+    "sha256": "806d944507c4ca8c0388266822258732b51a86ec568860d7788eee1b78b9e725"
+  },
+  "configs/templates/local_matrix/prithvi_3t_physical_branch_only.yaml": {
+    "bytes": 2900,
+    "sha256": "42cf9471547f49a1c8b3ff45be98013d5db57c0078df6634a6b64a7bc469d523"
+  },
+  "configs/templates/local_matrix/prithvi_3t_physical_e2e.yaml": {
+    "bytes": 3044,
+    "sha256": "343ac3b8b2811cc39d4d7e85669234f4fcde2139632618773b2ba68fab71e22b"
+  },
+  "configs/templates/local_matrix/prithvi_3t_physical_freeze_encoder.yaml": {
+    "bytes": 3056,
+    "sha256": "4ee989ac336ee9fdce91f9de117bef1efb6b49c0e712fd3ed8e1e2918b752c8e"
+  },
+  "configs/templates/local_matrix/prithvi_3t_physical_multiscale.yaml": {
+    "bytes": 3138,
+    "sha256": "634770791761333e8871ac00324d87bff3e486da545a09ff9ab105c0058c0e91"
+  },
+  "configs/templates/local_matrix/prithvi_bidirectional_target_residual_3t.yaml": {
+    "bytes": 2866,
+    "sha256": "079ce393820e8d3c0c012ee57cbbeba16bc11c5904b2aee2ce017bb8edd4f307"
+  },
+  "configs/templates/local_matrix/prithvi_chronological_3t.yaml": {
+    "bytes": 2414,
+    "sha256": "e5c88e70383796502f367cb42fe1fc4400df38400f17966f5e61b148614c3871"
+  },
+  "configs/templates/local_matrix/prithvi_plain_post_2t.yaml": {
+    "bytes": 2396,
+    "sha256": "82a4f37ca8eb17386ac39f2b80e8ef24c2e0c409527627b1bc100f696a33bd7e"
+  },
+  "configs/templates/local_matrix/prithvi_plain_pre_2t.yaml": {
+    "bytes": 2397,
+    "sha256": "cf4e421aafef5d9ede28c5f6d2cb057ca0e1a4aeaf2f5b72fcf469f3eb79c948"
+  },
+  "configs/templates/local_matrix/prithvi_post2_postchange_e2e.yaml": {
+    "bytes": 3030,
+    "sha256": "5ca9009992096daaa1e99a2fb2e2d0407f9bca58f7697c742bebf1d34ae253f4"
+  },
+  "configs/templates/local_matrix/prithvi_pre2_prechange_e2e.yaml": {
+    "bytes": 3031,
+    "sha256": "9aa33d1f8fd95231d7610c9c89ff581dfc763fb22089d6636d3a48cf94bd6e52"
+  },
+  "configs/templates/local_matrix/prithvi_single_t.yaml": {
+    "bytes": 2352,
+    "sha256": "00dc53c8e2fc96c71af4fde8e54ba21a385f29c02b8613a307817aea9d781a2e"
+  },
+  "configs/templates/local_matrix/prithvi_target_residual_2t.yaml": {
+    "bytes": 2849,
+    "sha256": "231f5cfa52844e9ba39e38d4e49dc98943de100c984a8edbcc33132a53ec9a78"
+  },
+  "configs/templates/local_matrix/prithvi_temporal_adapter_2t.yaml": {
+    "bytes": 2851,
+    "sha256": "79e609f19dcdac122585232639141b1dea13a7153e6dda03924014550df0deab"
+  },
+  "configs/templates/local_matrix/utae_3t_bidirectional_dnbr.yaml": {
+    "bytes": 1054,
+    "sha256": "775f408e89486124c7f655fb92a8d568a2566675976f29fa01860832cf643ddc"
+  },
+  "configs/templates/local_matrix/utae_3t_full_physical.yaml": {
+    "bytes": 1063,
+    "sha256": "b39b017846fef5175d6a250cc452dfaa969aeb3d76f240760a31bda888195e25"
+  },
+  "configs/templates/local_matrix/utae_chronological_3t.yaml": {
+    "bytes": 1049,
+    "sha256": "b93de413d9dcc59afd839eb6684ede76619c61633f7b1d55f90169bc98a5c453"
+  },
+  "configs/templates/local_matrix/utae_post_2t.yaml": {
+    "bytes": 1042,
+    "sha256": "08d080171c4e9e9b694d31566db40d1f9231e43011959788641cd8c94a794fe0"
+  },
+  "configs/templates/local_matrix/utae_pre_2t.yaml": {
+    "bytes": 1042,
+    "sha256": "ea401a1fc7d9d0052786aba57466e376192777a644054512e0e44cf4e1f1de09"
+  },
+  "configs/templates/local_matrix/utae_single_t.yaml": {
+    "bytes": 1032,
+    "sha256": "8829bca3bf6522f5cd1781f4f758b7963124ec6717b49d0659f0ad5083a424f8"
+  },
+  "configs/templates/reference/published_official_burnscars_native512.yaml": {
+    "bytes": 1455,
+    "sha256": "37f9161d6db45869976a965c58ab20e5d83f79496744d3cf2b912aec2167d337"
+  },
+  "documents/ALL_29_MODELS_TECHNICAL_DETAILS_EN.md": {
+    "bytes": 25280,
+    "sha256": "eee2d01c4ba7ebf5f2b3cd04b0c94d0e6bb4de789ae7c384bccc809823d797b8"
+  },
+  "models/MODEL_RELEASE_MANIFEST.csv": {
+    "bytes": 16121,
+    "sha256": "60095a5b74bdc54604bb86e2dde0839f1c7993d92f7adafc7b6202862560e3e1"
+  },
+  "reproducibility/requirements-lock.txt": {
+    "bytes": 3153,
+    "sha256": "f43e42e946268414f8a747dcb1d94323d85999b20c2eae57c911e85f3d3243a9"
+  },
+  "tests/run_release_checks.py": {
+    "bytes": 602,
+    "sha256": "f84a8965229af4289bf262922cbe0f050d91c05c207c302c548ccb3479ddde7a"
+  },
+  "tests/test_release_structure.py": {
+    "bytes": 1095,
+    "sha256": "3f47bc4f7d3562cce96e81ffb5262d00c1ef947d6c46b81b959fc1c2afcbacf9"
+  }
+}

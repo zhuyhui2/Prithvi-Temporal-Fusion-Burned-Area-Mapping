@@ -1,0 +1,42 @@
+# Frozen Paper 1 local protocol: pre60/post60, coverage >= 0.95, cap 180 d.
+# Bands: B02/B03/B04/B8A/B11/B12; normalized; native 512 labels.
+# Derived from: /mmfs1/home/jta90/code/prithvi-burn/experiments/paper1_utae_temporal_baseline_20260808/configs/utae_single_t.yaml
+data:
+  data_dir: data/new729/Samples
+  train_txt: data/new729/splits/train.txt
+  val_txt: data/new729/splits/val.txt
+  test_txt: data/new729/splits/test.txt
+  frame_order:
+  - t
+  physical_mode: none
+  normalize_images: true
+  mask_size: 512
+  batch_size: 1
+  num_workers: 8
+  train_augment: true
+model:
+  image_channels: 6
+  classes: 2
+  widths:
+  - 64
+  - 64
+  - 64
+  - 128
+  attention_heads: 16
+  attention_dim: 256
+  attention_key_dim: 4
+  attention_dropout: 0.1
+  physical_channels: 0
+  physical_hidden_channels: 32
+training:
+  lr: 0.0003
+  weight_decay: 0.0001
+  class_weights:
+  - 1.0
+  - 1.2
+  max_epochs: 60
+  accumulate_grad_batches: 4
+  gradient_clip_val: 1.0
+  early_stopping_patience: 10
+  early_stopping_min_delta: 0.0005
+  log_every_n_steps: 10

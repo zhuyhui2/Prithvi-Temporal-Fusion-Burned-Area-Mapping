@@ -1,0 +1,111 @@
+# Frozen Paper 1 local protocol: pre60/post60, coverage >= 0.95, cap 180 d.
+# Bands: B02/B03/B04/B8A/B11/B12; normalized; native 512 labels.
+# Derived from: /mmfs1/home/jta90/code/prithvi-burn/experiments/protocol_alignment_20260803/configs/paper1_target_residual_2t_officialnorm512.yaml
+seed_everything: 0
+trainer:
+  accelerator: gpu
+  devices: 1
+  precision: bf16-mixed
+  max_epochs: 35
+  log_every_n_steps: 10
+  check_val_every_n_epoch: 1
+  num_sanity_val_steps: 0
+  accumulate_grad_batches: 4
+  gradient_clip_val: 1.0
+  callbacks:
+  - class_path: lightning.pytorch.callbacks.ModelCheckpoint
+    init_args:
+      monitor: val/IoU_1
+      mode: max
+      save_top_k: 1
+      save_last: false
+      filename: best-epoch={epoch:02d}-step={step}
+      auto_insert_metric_name: false
+  - class_path: lightning.pytorch.callbacks.EarlyStopping
+    init_args:
+      monitor: val/IoU_1
+      mode: max
+      patience: 8
+      min_delta: 0.0005
+      check_finite: true
+  fast_dev_run: false
+data:
+  class_path: burnscar_temporal_2t_change_datamodule.BurnScarTemporal2TChangeDataModule
+  init_args:
+    data_dir: data/new729/Samples
+    train_txt: data/new729/splits/train.txt
+    val_txt: data/new729/splits/val.txt
+    test_txt: data/new729/splits/test.txt
+    change_features:
+    - dnbr
+    - dnir
+    - dswir2
+    - dndvi
+    batch_size: 1
+    num_workers: 4
+    normalize_images: true
+    mask_size: 512
+    mask_invalid_change: true
+    context_frame: t_minus
+    change_direction: context_to_target
+    image_frame_order:
+    - t_minus
+    - t
+model:
+  class_path: strategy_tasks.SingleTInitializedTargetResidualSegmentationTask
+  init_args:
+    model_args:
+      backbone: prithvi_eo_v2_300
+      backbone_pretrained: true
+      backbone_num_frames: 1
+      backbone_bands:
+      - BLUE
+      - GREEN
+      - RED
+      - NIR_NARROW
+      - SWIR_1
+      - SWIR_2
+      decoder: UNetDecoder
+      decoder_channels:
+      - 768
+      - 768
+      - 768
+      - 768
+      num_classes: 2
+      head_dropout: 0.1
+      rescale: true
+      change_channels: 4
+      change_hidden_channels: 64
+      fusion_dropout: 0.05
+      gate_init_bias: -2.0
+      change_residual_scale: 1.0
+      necks:
+      - name: SelectIndices
+        indices:
+        - 5
+        - 11
+        - 17
+        - 23
+      - name: ReshapeTokensToImage
+        effective_time_dim: 1
+      - name: LearnedInterpolateToPyramidal
+    model_factory: TargetDominantChangeResidualEncoderDecoderFactory
+    single_t_checkpoint: null
+    trainable_mode: residual_only
+    loss: ce
+    class_weights:
+    - 1.0
+    - 1.2
+    ignore_index: -1
+    lr: 0.0001
+    freeze_backbone: false
+    freeze_decoder: false
+    freeze_head: false
+    scheduler: null
+    scheduler_hparams: null
+optimizer:
+  class_path: torch.optim.AdamW
+  init_args:
+    lr: 0.0001
+    weight_decay: 0.01
+lr_scheduler: null

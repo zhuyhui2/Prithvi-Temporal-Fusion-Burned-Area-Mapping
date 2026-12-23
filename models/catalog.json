@@ -1,0 +1,422 @@
+{
+  "repository": "zhuyhui2/burned-area-temporal-fusion-models",
+  "revision": "46769ef437e25eeba9e0a82dc2b30c0c7ca873bd",
+  "models": [
+    {
+      "number": 1,
+      "id": "published_official_burnscars",
+      "label": "Published official BurnScars",
+      "template": "configs/templates/reference/published_official_burnscars_native512.yaml",
+      "resolved": null,
+      "checkpoint": null,
+      "seed": null,
+      "upstream": "https://huggingface.co/ibm-nasa-geospatial/Prithvi-EO-2.0-300M-BurnScars",
+      "figure6_row": 9,
+      "figure6_label": "Published official"
+    },
+    {
+      "number": 2,
+      "id": "matched_official_recipe_single_t",
+      "label": "Matched official-recipe Single-T",
+      "template": "configs/templates/local_matrix/matched_official_recipe_single_t.yaml",
+      "resolved": "configs/resolved_runs/matched_official_recipe_single_t_seed0.yaml",
+      "checkpoint": "models/local_28_models/matched_official_recipe_single_t/model.ckpt",
+      "seed": 0,
+      "figure6_row": 8,
+      "figure6_label": "Matched official-recipe"
+    },
+    {
+      "number": 3,
+      "id": "prithvi_single_t",
+      "label": "Prithvi Single-T",
+      "template": "configs/templates/local_matrix/prithvi_single_t.yaml",
+      "resolved": "configs/resolved_runs/prithvi_single_t_seed1.yaml",
+      "checkpoint": "models/local_28_models/prithvi_single_t/model.ckpt",
+      "seed": 1,
+      "figure6_row": 5,
+      "figure6_label": "Prithvi Single-T"
+    },
+    {
+      "number": 4,
+      "id": "prithvi_plain_pre_2t",
+      "label": "Plain Pre-2T",
+      "template": "configs/templates/local_matrix/prithvi_plain_pre_2t.yaml",
+      "resolved": "configs/resolved_runs/prithvi_plain_pre_2t_seed2.yaml",
+      "checkpoint": "models/local_28_models/prithvi_plain_pre_2t/model.ckpt",
+      "seed": 2,
+      "figure6_row": 7,
+      "figure6_label": "Plain Pre-2T"
+    },
+    {
+      "number": 5,
+      "id": "prithvi_plain_post_2t",
+      "label": "Plain Post-2T",
+      "template": "configs/templates/local_matrix/prithvi_plain_post_2t.yaml",
+      "resolved": "configs/resolved_runs/prithvi_plain_post_2t_seed1.yaml",
+      "checkpoint": "models/local_28_models/prithvi_plain_post_2t/model.ckpt",
+      "seed": 1
+    },
+    {
+      "number": 6,
+      "id": "prithvi_chronological_3t",
+      "label": "Chronological 3T",
+      "template": "configs/templates/local_matrix/prithvi_chronological_3t.yaml",
+      "resolved": "configs/resolved_runs/prithvi_chronological_3t_seed0.yaml",
+      "checkpoint": "models/local_28_models/prithvi_chronological_3t/model.ckpt",
+      "seed": 0,
+      "figure6_row": 3,
+      "figure6_label": "Chronological 3T"
+    },
+    {
+      "number": 7,
+      "id": "prithvi_3t_d4",
+      "label": "Chronological 3T + D4",
+      "template": "configs/templates/local_matrix/prithvi_3t_d4.yaml",
+      "resolved": "configs/resolved_runs/prithvi_3t_d4_seed1.yaml",
+      "checkpoint": "models/local_28_models/prithvi_3t_d4/model.ckpt",
+      "seed": 1
+    },
+    {
+      "number": 8,
+      "id": "prithvi_target_residual_2t",
+      "label": "Target-Residual 2T",
+      "template": "configs/templates/local_matrix/prithvi_target_residual_2t.yaml",
+      "resolved": "configs/resolved_runs/prithvi_target_residual_2t_seed1.yaml",
+      "checkpoint": "models/local_28_models/prithvi_target_residual_2t/model.ckpt",
+      "seed": 1,
+      "figure6_row": 6,
+      "figure6_label": "Target-Residual 2T"
+    },
+    {
+      "number": 9,
+      "id": "prithvi_temporal_adapter_2t",
+      "label": "Temporal Adapter 2T",
+      "template": "configs/templates/local_matrix/prithvi_temporal_adapter_2t.yaml",
+      "resolved": "configs/resolved_runs/prithvi_temporal_adapter_2t_seed1.yaml",
+      "checkpoint": "models/local_28_models/prithvi_temporal_adapter_2t/model.ckpt",
+      "seed": 1
+    },
+    {
+      "number": 10,
+      "id": "prithvi_bidirectional_target_residual_3t",
+      "label": "Bidirectional Target-Residual 3T",
+      "template": "configs/templates/local_matrix/prithvi_bidirectional_target_residual_3t.yaml",
+      "resolved": "configs/resolved_runs/prithvi_bidirectional_target_residual_3t_seed1.yaml",
+      "checkpoint": "models/local_28_models/prithvi_bidirectional_target_residual_3t/model.ckpt",
+      "seed": 1,
+      "figure6_row": 4,
+      "figure6_label": "Bidirectional Target-Residual 3T"
+    },
+    {
+      "number": 11,
+      "id": "prithvi_pre2_prechange_e2e",
+      "label": "Pre-2T + Physical Change",
+      "template": "configs/templates/local_matrix/prithvi_pre2_prechange_e2e.yaml",
+      "resolved": "configs/resolved_runs/prithvi_pre2_prechange_e2e_seed2.yaml",
+      "checkpoint": "models/local_28_models/prithvi_pre2_prechange_e2e/model.ckpt",
+      "seed": 2
+    },
+    {
+      "number": 12,
+      "id": "prithvi_post2_postchange_e2e",
+      "label": "Post-2T + Physical Change",
+      "template": "configs/templates/local_matrix/prithvi_post2_postchange_e2e.yaml",
+      "resolved": "configs/resolved_runs/prithvi_post2_postchange_e2e_seed0.yaml",
+      "checkpoint": "models/local_28_models/prithvi_post2_postchange_e2e/model.ckpt",
+      "seed": 0
+    },
+    {
+      "number": 13,
+      "id": "prithvi_3t_physical_branch_only",
+      "label": "3T Physical Branch-Only",
+      "template": "configs/templates/local_matrix/prithvi_3t_physical_branch_only.yaml",
+      "resolved": "configs/resolved_runs/prithvi_3t_physical_branch_only_seed0.yaml",
+      "checkpoint": "models/local_28_models/prithvi_3t_physical_branch_only/model.ckpt",
+      "seed": 0
+    },
+    {
+      "number": 14,
+      "id": "prithvi_3t_physical_e2e",
+      "label": "3T Physical End-to-End",
+      "template": "configs/templates/local_matrix/prithvi_3t_physical_e2e.yaml",
+      "resolved": "configs/resolved_runs/prithvi_3t_physical_e2e_seed0.yaml",
+      "checkpoint": "models/local_28_models/prithvi_3t_physical_e2e/model.ckpt",
+      "seed": 0
+    },
+    {
+      "number": 15,
+      "id": "prithvi_3t_physical_freeze_encoder",
+      "label": "3T Physical Freeze-Encoder",
+      "template": "configs/templates/local_matrix/prithvi_3t_physical_freeze_encoder.yaml",
+      "resolved": "configs/resolved_runs/prithvi_3t_physical_freeze_encoder_seed0.yaml",
+      "checkpoint": "models/local_28_models/prithvi_3t_physical_freeze_encoder/model.ckpt",
+      "seed": 0,
+      "figure6_row": 1,
+      "figure6_label": "3T Spectral Freeze-Encoder"
+    },
+    {
+      "number": 16,
+      "id": "prithvi_3t_physical_adapter",
+      "label": "3T Physical Adapter",
+      "template": "configs/templates/local_matrix/prithvi_3t_physical_adapter.yaml",
+      "resolved": "configs/resolved_runs/prithvi_3t_physical_adapter_seed0.yaml",
+      "checkpoint": "models/local_28_models/prithvi_3t_physical_adapter/model.ckpt",
+      "seed": 0
+    },
+    {
+      "number": 17,
+      "id": "prithvi_3t_physical_multiscale",
+      "label": "3T Physical Multi-Scale",
+      "template": "configs/templates/local_matrix/prithvi_3t_physical_multiscale.yaml",
+      "resolved": "configs/resolved_runs/prithvi_3t_physical_multiscale_seed0.yaml",
+      "checkpoint": "models/local_28_models/prithvi_3t_physical_multiscale/model.ckpt",
+      "seed": 0
+    },
+    {
+      "number": 18,
+      "id": "prithvi_3t_cpre_only",
+      "label": "3T + Cpre Only",
+      "template": "configs/templates/local_matrix/prithvi_3t_cpre_only.yaml",
+      "resolved": "configs/resolved_runs/prithvi_3t_cpre_only_seed0.yaml",
+      "checkpoint": "models/local_28_models/prithvi_3t_cpre_only/model.ckpt",
+      "seed": 0
+    },
+    {
+      "number": 19,
+      "id": "prithvi_3t_cpost_only",
+      "label": "3T + Cpost Only",
+      "template": "configs/templates/local_matrix/prithvi_3t_cpost_only.yaml",
+      "resolved": "configs/resolved_runs/prithvi_3t_cpost_only_seed0.yaml",
+      "checkpoint": "models/local_28_models/prithvi_3t_cpost_only/model.ckpt",
+      "seed": 0
+    },
+    {
+      "number": 20,
+      "id": "prithvi_3t_bidirectional_dnbr_only",
+      "label": "3T + Bidirectional dNBR",
+      "template": "configs/templates/local_matrix/prithvi_3t_bidirectional_dnbr_only.yaml",
+      "resolved": "configs/resolved_runs/prithvi_3t_bidirectional_dnbr_only_seed0.yaml",
+      "checkpoint": "models/local_28_models/prithvi_3t_bidirectional_dnbr_only/model.ckpt",
+      "seed": 0
+    },
+    {
+      "number": 21,
+      "id": "prithvi_3t_dual_full_freeze",
+      "label": "Dual-Branch Full-Change 3T",
+      "template": "configs/templates/local_matrix/prithvi_3t_dual_full_freeze.yaml",
+      "resolved": "configs/resolved_runs/prithvi_3t_dual_full_freeze_seed0.yaml",
+      "checkpoint": "models/local_28_models/prithvi_3t_dual_full_freeze/model.ckpt",
+      "seed": 0
+    },
+    {
+      "number": 22,
+      "id": "prithvi_3t_dual_dnbr_freeze",
+      "label": "Dual-Branch dNBR 3T",
+      "template": "configs/templates/local_matrix/prithvi_3t_dual_dnbr_freeze.yaml",
+      "resolved": "configs/resolved_runs/prithvi_3t_dual_dnbr_freeze_seed0.yaml",
+      "checkpoint": "models/local_28_models/prithvi_3t_dual_dnbr_freeze/model.ckpt",
+      "seed": 0,
+      "figure6_row": 2,
+      "figure6_label": "Dual-Branch dNBR 3T"
+    },
+    {
+      "number": 23,
+      "id": "prithvi_3t_dual_full_last4",
+      "label": "Dual-Branch Full-Change Last-4",
+      "template": "configs/templates/local_matrix/prithvi_3t_dual_full_last4.yaml",
+      "resolved": "configs/resolved_runs/prithvi_3t_dual_full_last4_seed0.yaml",
+      "checkpoint": "models/local_28_models/prithvi_3t_dual_full_last4/model.ckpt",
+      "seed": 0
+    },
+    {
+      "number": 24,
+      "id": "utae_single_t",
+      "label": "U-TAE Single-T",
+      "template": "configs/templates/local_matrix/utae_single_t.yaml",
+      "resolved": "configs/resolved_runs/utae_single_t_seed0.yaml",
+      "checkpoint": "models/local_28_models/utae_single_t/model.ckpt",
+      "seed": 0
+    },
+    {
+      "number": 25,
+      "id": "utae_pre_2t",
+      "label": "U-TAE Pre-2T",
+      "template": "configs/templates/local_matrix/utae_pre_2t.yaml",
+      "resolved": "configs/resolved_runs/utae_pre_2t_seed2.yaml",
+      "checkpoint": "models/local_28_models/utae_pre_2t/model.ckpt",
+      "seed": 2
+    },
+    {
+      "number": 26,
+      "id": "utae_post_2t",
+      "label": "U-TAE Post-2T",
+      "template": "configs/templates/local_matrix/utae_post_2t.yaml",
+      "resolved": "configs/resolved_runs/utae_post_2t_seed0.yaml",
+      "checkpoint": "models/local_28_models/utae_post_2t/model.ckpt",
+      "seed": 0
+    },
+    {
+      "number": 27,
+      "id": "utae_chronological_3t",
+      "label": "U-TAE Chronological 3T",
+      "template": "configs/templates/local_matrix/utae_chronological_3t.yaml",
+      "resolved": "configs/resolved_runs/utae_chronological_3t_seed1.yaml",
+      "checkpoint": "models/local_28_models/utae_chronological_3t/model.ckpt",
+      "seed": 1
+    },
+    {
+      "number": 28,
+      "id": "utae_3t_bidirectional_dnbr",
+      "label": "U-TAE 3T + dNBR",
+      "template": "configs/templates/local_matrix/utae_3t_bidirectional_dnbr.yaml",
+      "resolved": "configs/resolved_runs/utae_3t_bidirectional_dnbr_seed2.yaml",
+      "checkpoint": "models/local_28_models/utae_3t_bidirectional_dnbr/model.ckpt",
+      "seed": 2
+    },
+    {
+      "number": 29,
+      "id": "utae_3t_full_physical",
+      "label": "U-TAE 3T + Full Physical",
+      "template": "configs/templates/local_matrix/utae_3t_full_physical.yaml",
+      "resolved": "configs/resolved_runs/utae_3t_full_physical_seed0.yaml",
+      "checkpoint": "models/local_28_models/utae_3t_full_physical/model.ckpt",
+      "seed": 0,
+      "figure6_row": 10,
+      "figure6_label": "U-TAE 3T + Full Spectral"
+    }
+  ],
+  "weights": {
+    "models/local_28_models/matched_official_recipe_single_t/model.ckpt": {
+      "bytes": 3891715088,
+      "sha256": "f70cbf34a1852fcb93ff569d500566ef0611cc58e7161fec4685f388bad3283b"
+    },
+    "models/local_28_models/prithvi_3t_bidirectional_dnbr_only/model.ckpt": {
+      "bytes": 5413371533,
+      "sha256": "99d6a9fcd550abc2518f7bf73fb7c4717db374a50eb62012a1ad38f01897ab87",
+      "initializer": "models/local_28_models/prithvi_chronological_3t/model.ckpt"
+    },
+    "models/local_28_models/prithvi_3t_cpost_only/model.ckpt": {
+      "bytes": 5413385357,
+      "sha256": "1a0bb2c988eb5b1c687b0798e0493f121cfc849c45c333637c259b915e82cb84",
+      "initializer": "models/local_28_models/prithvi_chronological_3t/model.ckpt"
+    },
+    "models/local_28_models/prithvi_3t_cpre_only/model.ckpt": {
+      "bytes": 5413385357,
+      "sha256": "51e2f0e184a050e5c0ccb67e5b2c19c33ad04ce01e634ea46e1c47bedfa35ef1",
+      "initializer": "models/local_28_models/prithvi_chronological_3t/model.ckpt"
+    },
+    "models/local_28_models/prithvi_3t_d4/model.ckpt": {
+      "bytes": 5306021619,
+      "sha256": "7a6badebbd74d9de7e34b1bcda050cd12953faf653d357fe821e5cfc20f85fb2"
+    },
+    "models/local_28_models/prithvi_3t_dual_dnbr_freeze/model.ckpt": {
+      "bytes": 3065750436,
+      "sha256": "1470ff2ed7a8ab30a344d5be2e8356269665be793ba5798151f1def94109c269",
+      "initializer": "models/local_28_models/prithvi_chronological_3t/model.ckpt"
+    },
+    "models/local_28_models/prithvi_3t_dual_full_freeze/model.ckpt": {
+      "bytes": 3065791908,
+      "sha256": "79960a3fedcc38a5b79c83e9803751ff25a0de945e0472a23ce324065280e9d8",
+      "initializer": "models/local_28_models/prithvi_chronological_3t/model.ckpt"
+    },
+    "models/local_28_models/prithvi_3t_dual_full_last4/model.ckpt": {
+      "bytes": 3469651453,
+      "sha256": "012eac306dcfb571375e11a88abbf515290dcffe3654d6198e51f6795eefe84b",
+      "initializer": "models/local_28_models/prithvi_3t_dual_full_freeze/model.ckpt"
+    },
+    "models/local_28_models/prithvi_3t_physical_adapter/model.ckpt": {
+      "bytes": 5505500630,
+      "sha256": "93df791eb088f852b2a9109bd43ae17ddd7f4c34591aabf3f8f268341cb0d9e7",
+      "initializer": "models/local_28_models/prithvi_chronological_3t/model.ckpt"
+    },
+    "models/local_28_models/prithvi_3t_physical_branch_only/model.ckpt": {
+      "bytes": 1877725858,
+      "sha256": "ec62f60fca52301a2801668bf89591f6c29ff4fb527034c0ab1eceb4fe5dfb8c",
+      "initializer": "models/local_28_models/prithvi_chronological_3t/model.ckpt"
+    },
+    "models/local_28_models/prithvi_3t_physical_e2e/model.ckpt": {
+      "bytes": 5413413005,
+      "sha256": "3a62a23c029fd4efec7e3558dde8e6d3c04a9d422f02d4ae868bd6e507de7367",
+      "initializer": "models/local_28_models/prithvi_chronological_3t/model.ckpt"
+    },
+    "models/local_28_models/prithvi_3t_physical_freeze_encoder/model.ckpt": {
+      "bytes": 2982071190,
+      "sha256": "189686bcabb83bcf5627f906f2ad86ea5e4e6a5654bb99f70f34ed273a6a33c9",
+      "initializer": "models/local_28_models/prithvi_chronological_3t/model.ckpt"
+    },
+    "models/local_28_models/prithvi_3t_physical_multiscale/model.ckpt": {
+      "bytes": 5415439521,
+      "sha256": "0d3edd8874cb3cc6786574d401eb974f0f021457a811d3dafc12a58bc51ef677",
+      "initializer": "models/local_28_models/prithvi_chronological_3t/model.ckpt"
+    },
+    "models/local_28_models/prithvi_bidirectional_target_residual_3t/model.ckpt": {
+      "bytes": 1569385122,
+      "sha256": "73cb06cdf0bb5b2476ae204b923e25d68915960d66e7a78679b611ca7bedbe6b",
+      "initializer": "models/local_28_models/prithvi_single_t/model.ckpt"
+    },
+    "models/local_28_models/prithvi_chronological_3t/model.ckpt": {
+      "bytes": 5306021683,
+      "sha256": "46c14134d41b64683a33f2318d341a50dd1ff30cb7c3f1f3e7c912abcfaad613"
+    },
+    "models/local_28_models/prithvi_plain_post_2t/model.ckpt": {
+      "bytes": 4788499147,
+      "sha256": "f1f92cd08c93d70333fdf3200e82048d89084b99a7ab67d355022ba5e9c0ec3b"
+    },
+    "models/local_28_models/prithvi_plain_pre_2t/model.ckpt": {
+      "bytes": 4788499147,
+      "sha256": "0574b7b64611d5fd85eb79e44df3ce5b45cba6672ecec8306813aa28ae5ceb49"
+    },
+    "models/local_28_models/prithvi_post2_postchange_e2e/model.ckpt": {
+      "bytes": 4895862821,
+      "sha256": "95ac27d4bc271cc95b2c9a3f9b04bd35428f18c51c27daa0a1db50bf78860cd6",
+      "initializer": "models/training_initializers/prithvi_plain_post_2t_seed0/model.ckpt"
+    },
+    "models/local_28_models/prithvi_pre2_prechange_e2e/model.ckpt": {
+      "bytes": 4895862821,
+      "sha256": "1d24eeb9dbed22d81e486dd7c81c10043249028d9b76b853495af67ad5ca329e",
+      "initializer": "models/local_28_models/prithvi_plain_pre_2t/model.ckpt"
+    },
+    "models/local_28_models/prithvi_single_t/model.ckpt": {
+      "bytes": 4384223163,
+      "sha256": "bcc9e9fb7b23b0e47e0efa6fa6c686a811b7330633a4b74d253a8aaef8d7bc47"
+    },
+    "models/local_28_models/prithvi_target_residual_2t/model.ckpt": {
+      "bytes": 1569357474,
+      "sha256": "08ff326ce8694a92c7fce5a8ad2f12862e6ad11055dd78c5afd340b85fd837dc",
+      "initializer": "models/local_28_models/prithvi_single_t/model.ckpt"
+    },
+    "models/local_28_models/prithvi_temporal_adapter_2t/model.ckpt": {
+      "bytes": 1661444492,
+      "sha256": "809ed39c7761898f72cf2c787d4663e7391ba5ea0e3dbc41bf4751741b4f275d",
+      "initializer": "models/local_28_models/prithvi_single_t/model.ckpt"
+    },
+    "models/local_28_models/utae_3t_bidirectional_dnbr/model.ckpt": {
+      "bytes": 17263578,
+      "sha256": "2e1684dcd453bb5533ca7203f1cec57f6f943224230d5a24c7b5dab5ef04c078"
+    },
+    "models/local_28_models/utae_3t_full_physical/model.ckpt": {
+      "bytes": 17284314,
+      "sha256": "fbb271b3c72ab16f5b7a51e9d1c3a81550d9f3ae7a273377e4b966115e524501"
+    },
+    "models/local_28_models/utae_chronological_3t/model.ckpt": {
+      "bytes": 16915722,
+      "sha256": "e765c20a09b08332a04e8f24eef8b777db03214d53f093b3aa66aa2d0d2f5b3f"
+    },
+    "models/local_28_models/utae_post_2t/model.ckpt": {
+      "bytes": 16915722,
+      "sha256": "2f88b4aa0b00ce17d2c87774c11d8706ddec83f6c3378626f20f883d51c48aa0"
+    },
+    "models/local_28_models/utae_pre_2t/model.ckpt": {
+      "bytes": 16915722,
+      "sha256": "c0ffe3cbdfb0803f862e607b92482fa3dbfd13ec7353bad8252f1887cc2d028d"
+    },
+    "models/local_28_models/utae_single_t/model.ckpt": {
+      "bytes": 16915722,
+      "sha256": "409aad62492df9a7b55df0062275600f18f717f37cbbc9e98360e98453d24c4b"
+    },
+    "models/training_initializers/prithvi_plain_post_2t_seed0/model.ckpt": {
+      "bytes": 4788499147,
+      "sha256": "e53f7c436b930bbb194ad83510b3bababa82b1ee6fd4baa8751a3373140d033e"
+    }
+  }
+}

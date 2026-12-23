@@ -1,0 +1,55 @@
+# Published Prithvi-EO-2.0-300M-BurnScars inference reference.
+# This is not a retrained matched baseline. The frozen published checkpoint is
+# loaded separately by the evaluation command.
+seed_everything: 0
+
+trainer:
+  accelerator: gpu
+  devices: 1
+  precision: bf16-mixed
+  logger: false
+  num_sanity_val_steps: 0
+
+data:
+  class_path: published_official_burnscars_datamodule.PublishedOfficialBurnScarsDataModule
+  init_args:
+    data_dir: data/new729/Samples
+    train_txt: data/new729/splits/train.txt
+    val_txt: data/new729/splits/val.txt
+    test_txt: data/new729/splits/test.txt
+    batch_size: 1
+    num_workers: 8
+    mask_size: 512
+
+model:
+  class_path: terratorch.tasks.SemanticSegmentationTask
+  init_args:
+    model_factory: EncoderDecoderFactory
+    model_args:
+      backbone: prithvi_eo_v2_300
+      backbone_pretrained: true
+      backbone_bands: [BLUE, GREEN, RED, NIR_NARROW, SWIR_1, SWIR_2]
+      necks:
+        - name: SelectIndices
+          indices: [5, 11, 17, 23]
+        - name: ReshapeTokensToImage
+        - name: LearnedInterpolateToPyramidal
+      decoder: UNetDecoder
+      decoder_channels: [512, 256, 128, 64]
+      num_classes: 2
+    loss: ce
+    ignore_index: -1
+    freeze_backbone: false
+    freeze_decoder: false
+    freeze_head: false
+    plot_on_val: false
+    class_names: [Not burned, Burn scar]
+
+optimizer:
+  class_path: torch.optim.AdamW
+  init_args:
+    lr: 3.0e-5
+    weight_decay: 0.05
+
+lr_scheduler: null
+
